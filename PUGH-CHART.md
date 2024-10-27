@@ -18,3 +18,27 @@
 | Score(+)|    |32   |23    | 19 | 0  |
 | Score(-)  | | 17   | 21  | 23  | 0   |
 | Total   |   |15    |2    | -4 | 0   |
+
+
+DESIGN 1:
+![Screenshot 2024-10-27 190846](https://github.com/user-attachments/assets/1564b7bb-7fc5-45a1-b1f3-5201768ecda2)
+
+
+
+
+DESIGN 2:
+
+![Screenshot 2024-10-27 190508](https://github.com/user-attachments/assets/bdf18c83-06c9-4808-b60e-e3a9ab64950c)
+
+
+
+DESIGN 3:
+
+![Screenshot 2024-10-27 190710](https://github.com/user-attachments/assets/3cc51c91-7329-4d6e-8904-f78354aee531)
+
+
+
+DESIGN 4:
+
+![Screenshot 2024-10-27 191046](https://github.com/user-attachments/assets/f881a6a4-ede2-45de-beaa-fa2c4fe45a77)
+
