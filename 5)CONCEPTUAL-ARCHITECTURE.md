@@ -6,7 +6,7 @@
 |     |    | After the rain, the protector will close itself  |
 |     |    |   |
 |  2   | Notification    | Keep an account of duration of rain   |
-|      |                 | Notify the user about the rain in his/her device .                                    |
+|      |                 | Notify the user about the rain in his/her device .             |
 
 
 MORPHOLOGICAL CHART :
