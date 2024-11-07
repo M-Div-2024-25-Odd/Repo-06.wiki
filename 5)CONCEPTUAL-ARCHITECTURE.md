@@ -27,7 +27,7 @@ CONCEPT LIST :
 | SL No | Subfunctions | Concept 1 | Concept 2  | Concept 3 | Concept 4 |
 |----------|----------|----------|----------|----------|----------|
 |  1    | MOTORS  |SHUNT(DC)  | COMPOUND (DC)| SHUNT (DC)  | SERVO  |
-| 2    | SENSORS   | OPTICAL   | RESISTIVE  | CAPACITIVE    | RESISTIVE  |
+| 2    | SENSORS   | OPTICAL   | RESISTIVE  | RESISTIVE           | CAPACITIVE  |
 |  3    | RECIEVING THE SIGNALS  | ARDUINO   | PIC  |ARDUINO   | PIC   |
 |  4    | ENERGY SUPPLY   | BATTERY   | BATTERY   | BATTERY   | BATTERY  |
 |  5    | MATERIAL  OF PROTECTOR   | FIBRE  | TARPAULIN   | RAIN SHEETS   | CANVAS |
