@@ -44,5 +44,10 @@ DESIGN 4:
 
 
 
+Justification for the scores given :
+
+![image](https://github.com/user-attachments/assets/4ce112c2-6c34-40af-8efe-ea8c52579808)
+
+
 
 
