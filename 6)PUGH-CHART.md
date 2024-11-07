@@ -19,6 +19,12 @@
 | Score(-)  | | 0  | 21  | 17 |23  |
 | Total   |   |0 |2    | 15 |   -4 |
 
+Justification for the scores given :
+
+![image](https://github.com/user-attachments/assets/4ce112c2-6c34-40af-8efe-ea8c52579808)
+
+
+
 
 DESIGN 1:
 ![Screenshot 2024-10-27 190846](https://github.com/user-attachments/assets/1564b7bb-7fc5-45a1-b1f3-5201768ecda2)
@@ -44,9 +50,7 @@ DESIGN 4:
 
 
 
-Justification for the scores given :
 
-![image](https://github.com/user-attachments/assets/4ce112c2-6c34-40af-8efe-ea8c52579808)
 
 
 
