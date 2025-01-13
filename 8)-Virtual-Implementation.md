@@ -22,3 +22,8 @@ https://cad.onshape.com/
 
 ![Screenshot 2025-01-13 101812](https://github.com/user-attachments/assets/1cf23e3b-9511-49c7-a7b6-451494942c23)
 
+4) BILL OF MATERIALS : 
+
+![Screenshot 2025-01-13 104605](https://github.com/user-attachments/assets/e8208486-c9f6-4cc0-9b65-1faf2c50d5a8)
+
+
