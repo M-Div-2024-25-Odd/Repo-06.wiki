@@ -21,7 +21,7 @@
 
 Justification for the scores given :
 
-![image](https://github.com/user-attachments/assets/4ce112c2-6c34-40af-8efe-ea8c52579808)
+![Screenshot 2025-01-13 104010](https://github.com/user-attachments/assets/442487c4-312e-4ab8-810d-039b46db75a4)
 
 
 
