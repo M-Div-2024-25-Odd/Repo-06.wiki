@@ -1,8 +1,8 @@
 | Objectives | Weights |
 |----------|----------|
-| Safety  | 9  |
+| Safety  | 6  |
 | Ease of use   | 7  |
-| Protability    | 5   |
+| Protability    | 4  |
 | Use of standard  | 6  |
 | Cost   | 6 |
 
@@ -10,14 +10,14 @@
 
 | Design Objective | Weights | Design 1 | Design 2 | Design 3 | Design 4 |
 |----------|----------|----------|----------|----------|----------|
-| Safety    | 9   | Datum  | -   | ++   | -- |
+| Safety    | 6   | Datum  | -   | -   | + |
 | Ease of use    |7   | Datum  |+  |++   | +  |
-| Protability|5  | Datum  | ++  | -  | -   |
-| Use of Standard    | 6   |Datum   | --|-  |  + |
+| Durability| 4 | Datum  | ++  | -  | -   |
+| Use of Standard    | 9   |Datum   | -| ++ | -- |
 | Cost    |6  |Datum  | +  | - |  +    |
-| Score(+)|    |0  |23    | 32 | 19  |
-| Score(-)  | | 0  | 21  | 17 |23  |
-| Total   |   |0 |2    | 15 |   -4 |
+| Score(+)|    |0  | 21    | 32 | 19  |
+| Score(-)  | | 0  | 15  | 16 |22  |
+| Total   |   |0 | 6    | 16 | -3 |
 
 Justification for the scores given :
 
