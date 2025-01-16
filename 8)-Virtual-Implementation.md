@@ -15,8 +15,9 @@
 https://cad.onshape.com/
 
 2) CIRCUIT DIAGRAM :
+![Screenshot 2025-01-16 102528](https://github.com/user-attachments/assets/413fbc80-2e36-495a-bdb2-1c6e130c51c1)
 
-![Screenshot 2024-12-02 140248](https://github.com/user-attachments/assets/69d8a2ff-21aa-46aa-b8d2-499b509e6169)
+
 
 3) FLOW CHART :
 
