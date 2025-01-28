@@ -11,8 +11,8 @@
 | 9    | Connectivity mode  |   Bluetooth  |  | Yes  |   |
 | 10   |  Do you need rain water harvesting facility | No  |   | Yes |   |
 | 11   | Do you need rain alert sensor  | Yes |   | Yes |   |
-| 12   | Do you want your protected to be transperent or opaque | Opaque |  |   | Yes  |
-| 13   |  Which colour do you need on your opaque protector | Black |  |   | Yes  |
+| 12   | Do you want your protected to be transparent or opaque | Transparent |  |   | Yes  |
+| 13   |  Which colour do you need on your opaque protector | White |  |   | Yes  |
 | 14   |  How much area do you need for opaque protector | 1.2m x 1.2m  |   |   | Yes  |
 | 15   | In how many days do you need the project to be completed  | 60 Days|   |   | Yes  |
 | 16   | Do you even want sunlight protection  | No  | Yes|  |   |
