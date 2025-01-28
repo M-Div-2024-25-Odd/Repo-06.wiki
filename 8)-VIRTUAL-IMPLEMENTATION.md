@@ -9,6 +9,13 @@
 
 ![Screenshot 2025-01-12 194557](https://github.com/user-attachments/assets/27672fd0-5c69-4514-a728-3c567789adae)
 
+* Acrylic Parts:
+
+![Screenshot 2025-01-29 000247](https://github.com/user-attachments/assets/6e4854d2-6d8f-405a-8adb-fdb335feea91)
+
+![Screenshot 2025-01-29 000223](https://github.com/user-attachments/assets/9d2f1057-69cf-4ddf-9376-dd49210d1b0e)
+
+
 
 
 2) 
