@@ -36,8 +36,9 @@ https://cad.onshape.com/
 
 4)2D diagram :
 
+![media](https://github.com/user-attachments/assets/f6502661-afdd-4079-8cc6-0cab16e1003f)
 
 
-![WhatsApp Image 2024-11-29 at 20 04 24_6fd2fc55](https://github.com/user-attachments/assets/a8eb6602-a353-4eda-8cad-8ef6d71973c5)
+
 
 
