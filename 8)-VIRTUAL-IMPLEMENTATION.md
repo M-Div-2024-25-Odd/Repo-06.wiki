@@ -28,3 +28,11 @@ https://cad.onshape.com/
 ![Screenshot 2025-01-13 104605](https://github.com/user-attachments/assets/e8208486-c9f6-4cc0-9b65-1faf2c50d5a8)
 
 
+
+5)2D diagram :
+
+
+
+![WhatsApp Image 2024-11-29 at 20 04 24_6fd2fc55](https://github.com/user-attachments/assets/a8eb6602-a353-4eda-8cad-8ef6d71973c5)
+
+
